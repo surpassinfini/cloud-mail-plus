@@ -17,11 +17,11 @@ enabled = true
 [[d1_databases]]
 binding = "db"
 database_name = "cloud-mail-db"
-database_id = "YOUR_D1_DATABASE_ID"		#wrangler d1 create 后填入
+database_id = "d8c7da73-a8c5-4b3b-a6a4-5e751c1f6a8e"		#wrangler d1 create 后填入
 
 [[kv_namespaces]]
 binding = "kv"
-id = "YOUR_KV_NAMESPACE_ID"			#wrangler kv namespace create 后填入
+id = "e83be0554d8d4452be1100cb693e4361"			#wrangler kv namespace create 后填入
 
 
 [assets]
