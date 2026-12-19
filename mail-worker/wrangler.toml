@@ -23,12 +23,6 @@ database_id = "YOUR_D1_DATABASE_ID"		#wrangler d1 create 后填入
 binding = "kv"
 id = "YOUR_KV_NAMESPACE_ID"			#wrangler kv namespace create 后填入
 
-[[r2_buckets]]
-binding = "r2"
-bucket_name = "cloud-mail"
-
-[ai]
-binding = "ai"
 
 [assets]
 binding = "assets"			#静态资源绑定名默认不可修改
