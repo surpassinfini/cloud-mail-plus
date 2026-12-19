@@ -1,5 +1,4 @@
 name = "cloud-mail"
-routes = [{ pattern = "mail.example.com", custom_domain = true }]	#改成你自己的邮箱域名
 main = "src/index.js"
 compatibility_date = "2025-06-04"
 keep_vars = true
